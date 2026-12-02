@@ -1,23 +1,23 @@
 {
   "username": "Kartikk-26",
-  "generated_at": "2026-11-30T19:06:39Z",
+  "generated_at": "2026-12-02T02:19:39Z",
   "range": {
     "start": "2022-10-07",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 4755,
-  "last_year_contributions": 3136,
-  "active_days": 1030,
+  "total_contributions": 4781,
+  "last_year_contributions": 3162,
+  "active_days": 1031,
   "avg_per_active_day": 4.6,
   "current_streak": {
-    "length": 766,
+    "length": 767,
     "start": "2024-10-26",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
   "longest_streak": {
-    "length": 766,
+    "length": 767,
     "start": "2024-10-26",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
   "best_day": {
     "date": "2026-11-20",
@@ -222,12 +222,16 @@
     },
     {
       "month": "2026-11",
-      "total": 1087
+      "total": 1088
+    },
+    {
+      "month": "2026-12",
+      "total": 25
     }
   ],
   "grid_range": {
     "start": "2025-11-23",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
   "days": [
     {
@@ -1720,7 +1724,15 @@
     },
     {
       "date": "2026-11-30",
-      "count": 2
+      "count": 3
+    },
+    {
+      "date": "2026-12-01",
+      "count": 25
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0
     }
   ]
 }
